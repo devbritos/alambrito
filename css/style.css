@@ -1,0 +1,145 @@
+body{
+    margin:0;
+    padding:0;
+}
+
+
+
+.login{
+    border:3px solid white;
+    margin-top: 10px;
+    margin-bottom: 100px;
+    border-radius: 5px;
+    background-color: white;
+
+}
+.container{
+    padding-top:0;
+}
+
+.loginb{
+    width:41%;
+}
+
+
+.subazul{
+    color:blue;
+    text-decoration: underline;
+    font-weight: bolder;
+}
+
+.btn-primary{
+    background-color: darkgray;
+}
+.con{
+    text-decoration: underline;
+    font-weight: bold;
+}
+#contact{
+    padding-left: 30px;
+}
+#p-background{
+    background-color: beige;
+}
+#main-header h1 {
+
+    padding-left:20px;
+    padding-top: 15px;
+    padding-bottom:10px;
+    margin:0;
+}
+
+#main-header{
+    width: 100%;
+    background-color: gray;
+    color: white;
+    margin:0;
+}
+
+
+#main-header img{
+    height:70px;
+}
+#main-footer{
+    width: 100%;
+    background-color: gray;
+    padding: 10px 0;
+    text-align: center;
+    color: white;
+}
+
+#nav a{
+    padding-left: 20px
+}
+
+
+#nav a{
+    color:white;
+    text-decoration:none;
+    font-size:13px;
+    padding-right: 15px;
+    border-radius: 5px;
+}
+
+#nav :hover{
+    background-color: white;
+    color: gray;
+}
+
+.filtros-box{
+    background-color: white;
+    border: 4px solid gray;
+    border-radius: 7px;
+    width: fit-content;
+    margin: 0 auto;
+    padding:5px;
+}
+
+.filtros-box{
+    background-color: white;
+    border: 4px solid white;
+    border-radius: 5px;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+}
+
+.col-4{
+    transition: 0.3s;
+}
+
+.col-4:hover{
+    transform: translateY(-10px);
+}
+
+.button-red{
+    background-color: coral;
+    color:white;
+}
+.background-house{
+    background-color: white;
+    width: 100%;
+    margin-left: 10px;
+}
+
+.col-4{
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+#demo .carousel-inner img{
+    height: auto;
+    border-radius: 5px;
+}
+
+#demo{
+    width: 100%;
+}
+
+.carousel-item img{
+    width: 100% !important;
+    height: 420px !important;
+    object-fit: cover !important;
+    display: block;
+}
